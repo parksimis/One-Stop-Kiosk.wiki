@@ -23,13 +23,15 @@
 
 ## 🗓 주차별 계획
 
-1주차 : 주제 선정 및 기획
+1주차 : Ice Breaking 및 주제 선정
 
-2주차 : 문제 분석 및 프로젝트 설계
+2주차 : 최종 주제 선정 및 기획
 
-3주차 : 기능 구현 및 ProtoType 도출
+3주차 : 문제 분석 및 프로젝트 설계
 
-4주차 : 기능 병합 및 서비스 배포
+4주차 : 기능 구현 및 Proto Type 도축
+
+5주차 : 기능 병합 및 서비스 배포
 
 
 
@@ -43,7 +45,7 @@
 
 ## 🔙 BackEnd 명세
 
-* Database ERD
+* [Database ERD](https://github.com/parksimis/One-Stop-Kiosk/wiki/Database-ERD)
 
 
 
