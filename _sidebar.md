@@ -4,7 +4,9 @@
 
 <ul>
     <li>📦 <a href="https://github.com/parksimis/One-Stop-Kiosk/wiki/Database-ERD">Database ERD</a></li>
+    <li>🏗 <a href="https://github.com/parksimis/One-Stop-Kiosk/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">System Architecture</a></li>
 </ul>
+
 
 
 <h3> 📚프로젝트 수행일지 </h3>
@@ -27,10 +29,17 @@
 </ul>
 
 
-<h3> ‼ 느낀점 </h3>
+<h3> 💬 제언 </h3>
+
+<ul>
+    <li><a href="https://github.com/parksimis/One-Stop-Kiosk/wiki/%EC%8B%9C%EC%82%AC%EC%A0%90">시사점 및 한계점</a></li>
+</ul>
+
+
+
+<h3> ⁉ 느낀점 </h3>
 
 <ul>
     <li><a href="https://github.com/parksimis/One-Stop-Kiosk/wiki/%ED%8C%80-%EB%8A%90%EB%82%80%EC%A0%90">팀 느낀점</a></li>
     <li><a href="https://github.com/parksimis/One-Stop-Kiosk/wiki/%EA%B0%9C%EC%9D%B8%EB%B3%84-%EB%8A%90%EB%82%80%EC%A0%90">개인별 느낀점</a></li>
 </ul>
-
