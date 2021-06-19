@@ -47,7 +47,7 @@
 
 * [Database ERD](https://github.com/parksimis/One-Stop-Kiosk/wiki/Database-ERD)
 
-
+* [System Architecture](https://github.com/parksimis/One-Stop-Kiosk/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
 
 
