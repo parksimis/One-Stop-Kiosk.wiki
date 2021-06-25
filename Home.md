@@ -23,15 +23,17 @@
 
 ## 🗓 주차별 계획
 
-1주차 : Ice Breaking 및 주제 선정
+1주차 : [Ice Breaking 및 주제 선정](https://github.com/parksimis/One-Stop-Kiosk/wiki/202105_01_report)
 
-2주차 : 최종 주제 선정 및 기획
+2주차 : [최종 주제 선정 및 기획](https://github.com/parksimis/One-Stop-Kiosk/wiki/202105_02_report)
 
-3주차 : 문제 분석 및 프로젝트 설계
+3주차 : [문제 분석 및 프로젝트 설계](https://github.com/parksimis/One-Stop-Kiosk/wiki/202105_03_report)
 
-4주차 : 기능 구현 및 Proto Type 도축
+4주차 : [기능 구현 및 Proto Type 도출](https://github.com/parksimis/One-Stop-Kiosk/wiki/202105_04_report)
 
-5주차 : 기능 병합 및 서비스 배포
+5주차 : [기능 병합 및 서비스 배포](https://github.com/parksimis/One-Stop-Kiosk/wiki/202105_05_report)
+
+6주차 : [프로젝트 발표 및 마무리](https://github.com/parksimis/One-Stop-Kiosk/wiki/202105_06_report)
 
 
 
